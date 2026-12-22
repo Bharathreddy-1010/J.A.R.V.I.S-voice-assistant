@@ -1,0 +1,25 @@
+# Environment & Virtual Environments
+.env
+.env.*
+!.env.example
+envjarvis/
+enjarvis/
+venv/
+.venv/
+
+# Database file
+jarvis.db
+
+# User contacts
+contacts_1.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+PyWhatKit_DB.txt
+
+# OS / Editor
+.DS_Store
+.vscode/
